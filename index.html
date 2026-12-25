@@ -2,594 +2,203 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="yandex" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nails · студия маникюра и педикюра в Томске</title>
-<meta name="description" content="Nails в Томске: маникюр, педикюр, японский педикюр, наращивание, брови и ресницы. Цены из прайса, рейтинг 5,0 на Яндекс.Картах, запись онлайн.">
+<title>Nails · Студия маникюра и педикюра</title>
+<meta name="description" content="Студия на проспекте Кирова, 5А: маникюр, педикюр, наращивание, брови и ресницы. Онлайн-запись YCLIENTS, цены «мастер» и «ТОП-мастер» — в прайсе.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nails · студия маникюра и педикюра в Томске">
-<meta property="og:description" content="Маникюр, педикюр, японский педикюр, наращивание. Цены из прайса, запись онлайн.">
-<meta property="og:locale" content="ru_RU">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%278%27 fill=%27%2334313a%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Маникюр и педикюр в Томске — записывайтесь онлайн">
+<meta property="og:description" content="Студия на проспекте Кирова, 5А: маникюр, педикюр, наращивание, брови и ресницы. Онлайн-запись YCLIENTS, цены «мастер» и «ТОП-мастер» — в прайсе.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%2334313a%27/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/tenor-sans-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/onest-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="vibe.css">
-<style>
-  /* ---- шрифты: свои файлы, cyrillic + latin, swap ------------------------ */
-  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-
-  html, body { margin: 0; background: #f3e7e4; }
-
-  /* ---- тема: шесть цветов, два шрифта ------------------------------------ */
-  .v-page {
-    --v-canvas: #f3e7e4; --v-surface: #fbf6f4;
-    --v-ink: #2b292e; --v-ink-soft: #645b62;          /* 6,1:1 на бежевом */
-    --v-accent: #34313a; --v-accent-ink: #f8f0ee;
-    --v-accent-deep: #8c4b55;                           /* акцент для мелкого текста */
-    --v-font-display: "Tenor Sans", "Georgia", serif;
-    --v-font-text: "Onest", "Segoe UI", system-ui, sans-serif;
-    --v-shadow-color: 60 45 55;
-    --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .08), 0 8px 22px rgb(var(--v-shadow-color) / .10);
-    --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .10), 0 22px 54px rgb(var(--v-shadow-color) / .16);
-    --v-radius: 10px;
-    --v-track-tight: -0.01em;
-    /* мелкие кегли не ниже 13 и 15 px */
-    --v-t-xs: clamp(0.8125rem, 0.79rem + 0.15vw, 0.85rem);
-    --v-t-sm: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
-  }
-  /* Tenor Sans существует только в 400: дисплей без искусственной жирности */
-  .nd { font-weight: 400; letter-spacing: -0.01em; }
-  .nd--xl { font-size: var(--v-t-3xl); line-height: 1.02; }
-  .nd--lg { font-size: var(--v-t-2xl); line-height: 1.08; }
-  .nd--md { font-size: var(--v-t-xl); line-height: 1.14; }
-  .nd--sm { font-size: var(--v-t-lg); line-height: 1.2; }
-  @media (max-width: 700px) { .nd--xl { font-size: var(--v-t-2xl); } .nd--lg { font-size: var(--v-t-xl); } }
-  .nowrap { white-space: nowrap; }
-  .only-touch { display: none; }
-
-  /* ---- шапка: марка, индекс, одна кнопка. Сплошная подложка с размытием --- */
-  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: var(--v-4);
-    padding: var(--v-3) var(--v-gutter);
-    background: rgb(243 231 228 / .88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--v-hair); }
-  .bar__mark { font-family: var(--v-font-display); font-size: var(--v-t-base); letter-spacing: .01em; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; white-space: nowrap; }
-  .bar__mark i { width: .5em; height: .5em; border-radius: 50%; background: var(--v-accent); display: inline-block; flex: none; }
-  .index { display: flex; gap: var(--v-6); font-size: var(--v-t-sm); }
-  .index a { text-decoration: none; color: var(--v-ink-soft); display: inline-flex; align-items: baseline; gap: .45em; padding-block: .3em; transition: color .16s var(--v-ease-out); }
-  .index a small { font-size: var(--v-t-xs); font-variant-numeric: tabular-nums; color: var(--v-accent-deep); letter-spacing: .06em; }
-  @media (hover: hover) and (pointer: fine) { .index a:hover { color: var(--v-ink); } }
-  .bar .v-btn { padding: .75em 1.3em; }
-  @media (max-width: 860px) {
-    .index { gap: var(--v-4); font-size: var(--v-t-xs); }
-    .index a small, .index a[data-top] { display: none; }
-    .bar .v-btn { padding: .65em 1em; }
-  }
-  @media (max-width: 600px) {
-    .bar__mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-    .bar__mark i { width: .6rem; height: .6rem; }
-    .index { gap: var(--v-3); }
-    .index a[data-long] { display: none; }
-    .only-touch { display: inline; }
-  }
-
-  /* ---- акт 1 · лента работ ---------------------------------------------------- */
-  .gal { display: flex; flex-direction: column; justify-content: center; height: 100%; padding-top: 4.5rem; }
-  .gal__rail { padding-inline: var(--v-gutter); align-items: flex-start; gap: clamp(1rem, 2.5vw, 2.5rem); }
-  .gal__intro { flex: none; width: clamp(18rem, 28vw, 27rem); padding-top: clamp(.5rem, 4vh, 3rem); padding-right: var(--v-6); }
-  .gal__intro .v-label { display: block; margin-bottom: var(--v-5); }
-  .gal__intro h1 { font-size: clamp(1.9rem, 1.1rem + 1.9vw, 2.7rem); line-height: 1.08; }
-  .gal__intro p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 30ch; text-wrap: pretty; }
-  .gal__price { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink); display: flex; flex-wrap: wrap; gap: .3em .6em; align-items: baseline; }
-  .gal__intro .gal__price { color: var(--v-ink); }
-  .gal__price b { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); color: var(--v-accent-deep); white-space: nowrap; }
-  .gal__intro .v-btn { margin-top: var(--v-6); }
-
-  .work { flex: none; width: min(clamp(240px, 30vw, 400px), calc((100svh - 15rem) * .75)); }
-  .work__card { display: block; background: var(--v-surface); border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1); cursor: zoom-in; }
-  .work__card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-  /* подпись – факт, она есть всегда; активная отличается номером и полной плотностью */
-  .work__cap { display: grid; grid-template-columns: auto 1fr; gap: var(--v-1) var(--v-4); padding: var(--v-4) 0 0; opacity: .7; transition: opacity .32s var(--v-ease-out); }
-  .work.is-near .work__cap { opacity: 1; }
-  @media (hover: hover) and (pointer: fine) { .work:hover .work__cap { opacity: 1; } }
-  .work__num { font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); color: var(--v-accent-deep); font-variant-numeric: tabular-nums; padding-top: .25em; }
-  .work__cap h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); letter-spacing: -0.005em; }
-  .work__cap p { grid-column: 2; color: var(--v-ink); font-size: var(--v-t-sm); }
-  .work__cap p span { color: var(--v-ink-soft); }
-
-  /* фирменный ход: линия-указатель над лентой; заполнение от --gal-p (свой JS) */
-  .pointer { position: absolute; z-index: 4; left: var(--v-gutter); right: var(--v-gutter); top: clamp(4.6rem, 10vh, 6.5rem);
-    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--v-4); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); }
-  .pointer__num { font-variant-numeric: tabular-nums; color: var(--v-ink); }
-  .pointer__num i { font-style: normal; color: var(--v-ink-soft); }
-  .pointer__line { position: relative; height: 1px; background: var(--v-hair-strong); }
-  .pointer__line b { position: absolute; left: 0; top: 0; height: 100%; width: calc(var(--gal-p, 0) * 100%); background: var(--v-accent); }
-  .pointer__line s { position: absolute; top: -3px; left: calc(var(--gal-p, 0) * 100%); width: 7px; height: 7px; margin-left: -3px; border-radius: 50%; background: var(--v-accent); text-decoration: none; }
-  .pointer__name { color: var(--v-ink); }
-  @media (max-width: 860px) {
-    .gal { padding-top: 5rem; }
-    .gal__intro { width: 56vw; padding-top: 0; padding-right: var(--v-3); }
-    .gal__intro h1 { font-size: var(--v-t-xl); }
-    .work { width: min(78vw, calc((100svh - 14rem) * .75)); }
-    .pointer { top: 4.4rem; gap: var(--v-3); }
-  }
-  /* Тач: движок делает сцену горизонтальной прокруткой пальцем. Свой JS выносит вводную
-     карточку и указатель над ленту (класс gal--touch), лента начинается с работы 01 целиком. */
-  @media (pointer: coarse) {
-    .gal--touch { padding-top: 5rem; padding-bottom: var(--v-2); }
-    .gal--touch .gal__intro { width: auto; max-width: 36rem; padding: 0 var(--v-gutter); margin-bottom: var(--v-5); }
-    .gal--touch .gal__intro p { display: none; }
-    .gal--touch .gal__intro .gal__price { display: flex; margin-top: var(--v-3); }
-    .gal--touch .gal__intro .v-btn { margin-top: 1.25rem; }
-    .gal--touch .pointer { position: static; margin: 0 var(--v-gutter) var(--v-4); }
-    .gal--touch .gal { height: auto; padding-top: 0; display: block; }
-    .gal--touch [data-v-stage] { scroll-padding-inline: var(--v-gutter); }
-    .gal--touch .work { width: min(62vw, 21rem); }
-    .gal--touch .work__cap h3 { font-size: var(--v-t-base); }
-  }
-
-  /* ---- акт 2 · услуги и цены: строки с линиями ------------------------------- */
-  .services { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); grid-template-rows: auto 1fr; gap: var(--v-8) var(--v-9); align-items: start; }
-  .services__head { grid-column: 1; grid-row: 1; }
-  .services__fig { grid-column: 1; grid-row: 2; width: min(100%, 20rem); border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1); background: var(--v-surface); }
-  .services__fig img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-  .services__fig figcaption { padding: var(--v-3) var(--v-4) var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
-  .services__fig figcaption b { color: var(--v-ink); font-weight: 500; }
-  .services__list { grid-column: 2; grid-row: 1 / span 2; }
-  .services__head .v-label { display: block; margin-bottom: var(--v-5); }
-  .services__head p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 34ch; }
-  .terms { margin-top: var(--v-7); display: grid; gap: var(--v-3); font-size: var(--v-t-sm); }
-  .terms li { display: grid; grid-template-columns: auto 1fr; gap: var(--v-3); align-items: baseline; }
-  .terms li::before { content: ""; width: 1.4rem; height: 1px; background: var(--v-accent); align-self: center; }
-  .terms b { font-weight: 600; }
-  .rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--v-1) var(--v-6); align-items: baseline; padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); }
-  .rows li:last-child { border-bottom: 1px solid var(--v-hair); }
-  .rows h3 { grid-row: 1; grid-column: 1; font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); letter-spacing: -0.005em; }
-  .rows p { grid-row: 2; grid-column: 1; color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 44ch; }
-  .rows .time { grid-row: 1; grid-column: 2; color: var(--v-ink-soft); font-size: var(--v-t-sm); white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .rows .price { grid-row: 1; grid-column: 3; font-family: var(--v-font-display); font-size: var(--v-t-lg); color: var(--v-accent-deep); white-space: nowrap; min-width: 6.5ch; text-align: right; }
-  .rows .free { color: var(--v-ink); font-weight: 500; }
-  /* промежуточный призыв: та же кнопка, рядом одна строка-факт */
-  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-5); margin-top: var(--v-7); }
-  .cta span { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 34ch; text-wrap: pretty; }
-  @media (max-width: 860px) {
-    .services { grid-template-columns: 1fr; grid-template-rows: none; gap: var(--v-7); }
-    .services__head, .services__list, .services__fig { grid-column: 1; grid-row: auto; }
-    .services__fig { width: min(100%, 17rem); }
-    .rows li { grid-template-columns: minmax(0, 1fr) auto; }
-    .rows .time { grid-row: 2; grid-column: 1; }
-    .rows p { grid-row: 3; }
-    .rows .price { grid-column: 2; font-size: var(--v-t-base); }
-  }
-
-  /* ---- акт 3 · стерильность ---------------------------------------------------- */
-  .clean { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: var(--v-8) var(--v-9); align-items: center; }
-  .clean__fig { border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 16 / 10; background: var(--v-surface); }
-  .clean__fig img { width: 100%; height: 100%; object-fit: cover; }
-  .clean__copy .v-label { display: block; margin-bottom: var(--v-5); }
-  .facts { margin-top: var(--v-6); }
-  .facts li { padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
-  .facts li:last-child { border-bottom: 1px solid var(--v-hair); }
-  .facts b { font-weight: 500; }
-  .facts span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
-  @media (max-width: 860px) { .clean { grid-template-columns: 1fr; gap: var(--v-6); } .clean__fig { aspect-ratio: 16 / 11; } }
-
-  /* ---- акт 4 · мастер ------------------------------------------------------------ */
-  .master { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: var(--v-8) var(--v-9); align-items: center; }
-  .master__copy .v-label { display: block; margin-bottom: var(--v-5); }
-  .lines { margin-top: var(--v-6); max-width: 46ch; }
-  .lines p { padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); text-wrap: pretty; }
-  .lines p:last-child { border-bottom: 1px solid var(--v-hair); }
-  .master__fig { position: relative; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 3 / 4; background: var(--v-surface); max-width: 30rem; justify-self: end; width: 100%; }
-  .master__fig img { width: 100%; height: 100%; object-fit: cover; }
-  /* скрим только на нижней трети, под подписью; верх кадра без высветления */
-  .master__fig .v-scrim { top: auto; height: 42%; }
-  .master__fig figcaption { position: absolute; z-index: 3; left: var(--v-5); right: var(--v-5); bottom: var(--v-5); display: grid; gap: .2em; }
-  .master__fig figcaption b { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); }
-  .master__fig figcaption span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
-  .master__fig figcaption .fact { color: var(--v-ink); }
-  @media (max-width: 860px) { .master { grid-template-columns: 1fr; gap: var(--v-6); } .master__fig { justify-self: start; max-width: 24rem; } }
-
-  /* ---- акт 5 · отзывы с Яндекс.Карт (честные слоты) ------------------------------ */
-  @property --r { syntax: "<number>"; inherits: false; initial-value: 0; }
-  .reviews__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--v-6) var(--v-8); align-items: end; margin-bottom: var(--v-7); }
-  .reviews__head .v-label { display: block; margin-bottom: var(--v-5); }
-  .reviews__rating { display: grid; grid-template-columns: auto auto; gap: var(--v-1) var(--v-4); align-items: center; font-size: var(--v-t-sm); }
-  .reviews__num { grid-row: 1 / span 2; font-family: var(--v-font-display); font-size: var(--v-t-xl); line-height: 1; color: var(--v-ink); }
-  .reviews__rating a { color: var(--v-ink); }
-  /* звёзды без картинок: пять фигур, заливка по --r (0..5) */
-  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
-    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
-  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
-  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
-  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
-  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-size: var(--v-t-lg); line-height: 1.4; }
-  .reviews__text { text-wrap: pretty; }
-  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
-  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
-  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } .reviews__head { grid-template-columns: 1fr; align-items: start; margin-bottom: var(--v-6); } }
-
-  /* ---- акт 6 · запись (финал) ------------------------------------------------------ */
-  .close { height: 100%; display: grid; grid-template-rows: 1fr auto; padding: 0 var(--v-gutter); }
-  .close__inner { align-self: center; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: var(--v-8); align-items: end; padding-top: var(--v-9); }
-  .close__inner p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 38ch; text-wrap: pretty; }
-  .close__btns { margin-top: var(--v-6); display: flex; flex-wrap: wrap; gap: var(--v-3); }
-  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
-  .close__tel { font-family: var(--v-font-display); font-size: var(--v-t-xl); text-decoration: none; color: var(--v-ink); display: inline-block; padding-block: .4em; margin-bottom: var(--v-1); }
-  .close__meta b { color: var(--v-ink); font-weight: 500; }
-  .close__meta a:not(.close__tel) { color: var(--v-ink); display: inline-block; padding-block: .25em; }
-  .foot { display: flex; justify-content: space-between; gap: var(--v-4); flex-wrap: wrap; padding: var(--v-6) 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
-  @media (max-width: 860px) { .close__inner { grid-template-columns: 1fr; gap: var(--v-6); padding-top: var(--v-8); } .close__tel { font-size: var(--v-t-lg); } }
-
-  /* ---- увеличение фото работы: нативный dialog --------------------------------------- */
-  .zoom { border: 0; padding: 0; margin: 0; background: transparent; max-width: none; max-height: none; width: 100vw; height: 100svh; inset: 0; color: var(--v-ink); }
-  .zoom[open] { display: grid; place-items: center; }
-  .zoom::backdrop { background: rgb(43 41 46 / .62); }
-  .zoom img { max-width: min(92vw, 40rem); max-height: 88svh; width: auto; height: auto; border-radius: var(--v-radius); box-shadow: var(--v-e2); background: var(--v-surface); cursor: zoom-out; }
-  .zoom__close { position: fixed; top: max(var(--v-4), env(safe-area-inset-top)); right: var(--v-gutter); width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--v-surface); color: var(--v-ink); box-shadow: var(--v-e1); font-size: 1.4rem; line-height: 1; display: grid; place-items: center; }
+<style>@font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root { --c-canvas: #f3e7e4; --c-surface: #fbf6f4; --c-ink: #2b292e; --c-ink-soft: #645b62; --c-accent: #34313a; --c-accent-ink: #f8f0ee; --c-accent-deep: #8c4b55; --f-display: "Tenor Sans", "Georgia", serif; --f-text: "Onest", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
 </style>
+<link rel="stylesheet" href="style-prod.css">
 </head>
-<body>
-<div class="v-page">
-  <span data-v-progress></span>
-
-  <header class="bar">
-    <a class="bar__mark" href="#raboty"><i aria-hidden="true"></i><span>Nails</span></a>
-    <nav class="index" aria-label="Индекс">
-      <a href="#raboty" data-top><small>01–05</small>Работы</a>
-      <a href="#ceny"><small>06</small>Цены</a>
-      <a href="#studiya" data-long><small>07</small>Студия</a>
-      <a href="#pedikyur"><small>08</small>Педикюр</a>
-      <a href="#otzyvy"><small>09</small>Отзывы</a>
-    </nav>
-    <a class="v-btn" href="https://wa.me/79234577551" target="_blank" rel="noopener">Записаться</a>
-  </header>
-
-  <main>
-
-    <!-- 1 · ЛЕНТА РАБОТ: спина страницы, галерея-каталог -->
-    <section data-v-act="pan" data-v-span="4.6" id="raboty" aria-label="Работы">
-      <div data-v-stage>
-        <div class="pointer" aria-hidden="true">
-          <span class="pointer__num"><span id="ptr-n">01</span><i> / 05</i></span>
-          <span class="pointer__line"><b></b><s></s></span>
-          <span class="pointer__name" id="ptr-name">Нюд</span>
-        </div>
-
-        <div class="gal">
-          <div class="gal__rail" data-v-pan="0.02">
-            <div class="gal__intro" data-v-cue="0 1 0 0">
-              <span class="v-label"><span class="only-touch">Nails · </span>Студия маникюра и педикюра</span>
-              <h1 class="v-display nd nd--xl">Маникюр и педикюр в Томске – запись онлайн</h1>
-              <p>Пять работ ниже, под каждой цена из прайса студии. Работаем ежедневно с 10:00 до 21:00.</p>
-              <div class="gal__price"><b>2200&nbsp;₽</b><span>маникюр с покрытием гель-лак</span></div>
-              <a class="v-btn" href="https://wa.me/79234577551" target="_blank" rel="noopener">Записаться</a>
-            </div>
-
-            <figure class="work" data-work="Графика">
-              <a class="work__card" href="assets/work1.webp" data-zoom data-v-tilt="5">
-                <img src="assets/work1.webp" alt="Французский маникюр, молочные кончики" width="900" height="1200">
-              </a>
-              <figcaption class="work__cap">
-                <span class="work__num">01</span>
-                <h3>Френч, мягкая форма</h3>
-                <p><span>Маникюр гель + френч.</span> <span class="nowrap">3000&nbsp;₽</span></p>
-              </figcaption>
-            </figure>
-
-            <figure class="work" data-work="Омбре">
-              <a class="work__card" href="assets/work2.webp" data-zoom data-v-tilt="5">
-                <img src="assets/work2.webp" alt="Миндаль, красно-чёрное омбре" width="900" height="1200">
-              </a>
-              <figcaption class="work__cap">
-                <span class="work__num">02</span>
-                <h3>Омбре, красный миндаль</h3>
-                <p><span>Покрытие гель-лак, дизайн.</span> <span class="nowrap">2200&nbsp;₽</span></p>
-              </figcaption>
-            </figure>
-
-            <figure class="work" data-work="Френч">
-              <a class="work__card" href="assets/work3.webp" data-zoom data-v-tilt="5">
-                <img src="assets/work3.webp" alt="Розовые ногти с графичным зигзагом" width="900" height="1200">
-              </a>
-              <figcaption class="work__cap">
-                <span class="work__num">03</span>
-                <h3>Графика, розовый</h3>
-                <p><span>Покрытие гель-лак, простой дизайн.</span> <span class="nowrap">2200&nbsp;₽</span></p>
-              </figcaption>
-            </figure>
-
-            <figure class="work" data-work="Яркий">
-              <a class="work__card" href="assets/work4.webp" data-zoom data-v-tilt="5">
-                <img src="assets/work4.webp" alt="Яркий геометричный дизайн на миндале" width="900" height="1200">
-              </a>
-              <figcaption class="work__cap">
-                <span class="work__num">04</span>
-                <h3>Яркий дизайн, геометрия</h3>
-                <p><span>Сложный дизайн.</span> <span class="nowrap">от 50&nbsp;₽ за ноготь</span></p>
-              </figcaption>
-            </figure>
-
-            <figure class="work" data-work="Матовый">
-              <a class="work__card" href="assets/work5.webp" data-zoom data-v-tilt="5">
-                <img src="assets/work5.webp" alt="Матовое покрытие синего цвета" width="900" height="1200">
-              </a>
-              <figcaption class="work__cap">
-                <span class="work__num">05</span>
-                <h3>Матовый, синий</h3>
-                <p><span>Маникюр с покрытием гель-лак.</span> <span class="nowrap">2200&nbsp;₽</span></p>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
+<body class="s-prod" id="top" data-wa="79234577551" data-tg="nailstskk" data-max="">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Nails</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+79234577551">+7 (923) 457-75-51</a>
+    <a class="s-btn s-btn--sm" href="https://n296794.yclients.ru/" target="_blank" rel="noopener">Записаться онлайн</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Студия маникюра и педикюра · Томск</p>
+      <h1>Маникюр и педикюр в Томске — записывайтесь онлайн</h1>
+      <p class="s-lead">Студия на проспекте Кирова, 5А: маникюр, педикюр, наращивание, брови и ресницы. Онлайн-запись YCLIENTS, цены «мастер» и «ТОП-мастер» — в прайсе.</p>
+      <ul class="s-ticks"><li>5,0 на Яндекс.Картах · 111 отзывов</li><li>294 фото работ на карточке</li><li>Онлайн-запись YCLIENTS · ежедневно 10:00–21:00</li></ul>
+      <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 111 отзывов</p>
+      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Яркий маникюр с бирюзовыми, розовыми, жёлтыми и сиреневыми ногтями" loading="lazy" decoding="async"><figcaption>Яркий дизайн — работа из карточки Nails</figcaption></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="7" data-closed="" data-slots="10:00,11:00,12:00,13:00,14:00,15:00,16:00,17:00,18:00,19:00,20:00" data-message="Здравствуйте! Хочу записаться в Nails: {услуга}, {день} в {время}." onsubmit="return false">
+      <h2 class="s-widget__title">Написать в мессенджер</h2>
+      <fieldset><legend>Услуга</legend>
+        <div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="svc" value="0" data-name="Маникюр с покрытием гель-лак, базовый" data-price="2200" data-from="" data-min="" checked><span>Маникюр с покрытием гель-лак, базовый</span><b>2 200 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="1" data-name="Педикюр полный с покрытием гель-лак" data-price="2900" data-from="" data-min=""><span>Педикюр полный с покрытием гель-лак</span><b>2 900 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="2" data-name="Наращивание, длина 1–2" data-price="2700" data-from="" data-min=""><span>Наращивание, длина 1–2</span><b>2 700 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="3" data-name="Ламинирование бровей: долговременная укладка + окрашивание + коррекция" data-price="2400" data-from="" data-min=""><span>Ламинирование бровей: долговременная укладка + окрашивание + коррекция</span><b>2 400 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="4" data-name="Ламинирование ресниц + окрашивание ресниц" data-price="2200" data-from="" data-min=""><span>Ламинирование ресниц + окрашивание ресниц</span><b>2 200 ₽</b></label></div>
+      </fieldset>
+      <fieldset><legend>День</legend><div class="s-chips" data-s-days></div></fieldset>
+      <fieldset><legend>Время</legend><div class="s-chips" data-s-times></div></fieldset>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" data-s-msg="whatsapp" href="#">Отправить в WhatsApp</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="#">Telegram</a>
       </div>
-    </section>
+      <p class="s-send__note" data-s-copied hidden>Текст скопирован – вставьте его в чат.</p>
+      
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Яркий маникюр с бирюзовыми, розовыми, жёлтыми и сиреневыми ногтями" decoding="async" fetchpriority="high"></figure>
+  </section>
 
-    <!-- 2 · УСЛУГИ И ЦЕНЫ: строки с линиями -->
-    <section class="v-section v-section--tight" data-v-act="flow" id="ceny" aria-label="Услуги и цены">
-      <div class="v-wrap services">
-        <div class="services__head" data-v-in data-v-stagger="60">
-          <span class="v-label">06 · Услуги и цены</span>
-          <h2 class="v-display nd nd--lg">Цены из прайса студии</h2>
-          <p>Это цены с карточки студии на Яндекс.Картах: у мастера. У ТОП-мастера цены выше.</p>
-          <ul class="terms">
-            <li><span><b>Рейтинг 5,0</b> на Яндекс.Картах, 154 оценки</span></li>
-            <li><span><b>Запись онлайн</b> или в мессенджере: WhatsApp, Telegram, ВКонтакте</span></li>
-            <li><span><b>Ежедневно с 10:00 до 21:00</b>, проспект Кирова, 5А</span></li>
-          </ul>
-        </div>
-        <figure class="services__fig" data-v-in>
-          <img src="assets/pedicure.webp" alt="Педикюр: зелёный дизайн на ногтях ног" width="900" height="1200" loading="lazy">
-          <figcaption><b>Педикюр тоже.</b> С покрытием гель-лак – 2900&nbsp;₽, без покрытия – 2200&nbsp;₽.</figcaption>
-        </figure>
-        <div class="services__list">
-          <ul class="rows" data-v-in data-v-stagger="50">
-            <li><h3>Маникюр без покрытия</h3><span class="time">мастер</span><span class="price v-nums">1250&nbsp;₽</span><p>Обработка формы и кутикулы. Экспресс-маникюр – 600&nbsp;₽, мужской – 1300&nbsp;₽, детский (5–10 лет) – 900&nbsp;₽.</p></li>
-            <li><h3>Маникюр с покрытием гель-лак</h3><span class="time">мастер</span><span class="price v-nums">2200&nbsp;₽</span><p>Базовый маникюр и покрытие гель-лаком. У ТОП-мастера – 2500&nbsp;₽.</p></li>
-            <li><h3>Маникюр + гель</h3><span class="time">мастер</span><span class="price v-nums">2600&nbsp;₽</span><p>Укрепление гелем и гель-лак: надёжное покрытие для тонких и ломких ногтей.</p></li>
-            <li><h3>Маникюр гель + френч</h3><span class="time">мастер</span><span class="price v-nums">3000&nbsp;₽</span><p>Маникюр с укреплением гелем и френчем. У ТОП-мастера – 3400&nbsp;₽.</p></li>
-            <li><h3>Японский маникюр</h3><span class="time">мастер</span><span class="price v-nums">2000&nbsp;₽</span><p>SPA с парафинотерапией – 2400&nbsp;₽: гладкие блестящие ногти и мягкая кожа рук.</p></li>
-            <li><h3>Педикюр с покрытием гель-лак</h3><span class="time">мастер</span><span class="price v-nums">2900&nbsp;₽</span><p>Полный педикюр: стопы, пальцы, форма и покрытие. Без покрытия – 2200&nbsp;₽, только пальчики с гель-лаком – 2250&nbsp;₽.</p></li>
-            <li><h3>Японский педикюр</h3><span class="time">мастер</span><span class="price v-nums">2900&nbsp;₽</span><p>Обработка стоп, удаление кутикулы, шлифовка и полировка ногтей пастами с минералами. Только пальчики – 2250&nbsp;₽.</p></li>
-            <li><h3>Наращивание ногтей</h3><span class="time">мастер</span><span class="price v-nums">от 2700&nbsp;₽</span><p>Длина 1–2 – 2700&nbsp;₽, длина 3–4 – 2900&nbsp;₽, длина 5–6 – 3100&nbsp;₽.</p></li>
-            <li><h3>Дизайн и снятие</h3><span class="time">любой мастер</span><span class="price v-nums">от 50&nbsp;₽</span><p>Простой и сложный дизайн – от 50&nbsp;₽ за ноготь. Снятие гель-лака – 500&nbsp;₽.</p></li>
-            <li><h3>Ресницы и брови</h3><span class="time">любой мастер</span><span class="price v-nums">от 800&nbsp;₽</span><p>Окрашивание ресниц – 800&nbsp;₽, коррекция бровей – 900&nbsp;₽, ламинирование ресниц с окрашиванием – 2200&nbsp;₽.</p></li>
-          </ul>
-          <div class="cta" data-v-in>
-            <a class="v-btn" href="https://wa.me/79234577551" target="_blank" rel="noopener">Записаться</a>
-            <span>Выберите услугу и запишитесь: онлайн или в мессенджере.</span>
-          </div>
-        </div>
+  
+
+  <section class="s-section s-reveal" id="prices">
+    <header class="s-section__head"><h2>Услуги и цены</h2><p>Цены мастера; в примечании — ТОП-мастер, если его цена отличается. Позиции — из прайса на карточке.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Педикюр</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Педикюр полный с покрытием гель-лак<em>ТОП-мастер — 3 200 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Педикюр пальчиков + гель-лак<em>ТОП-мастер — 2 450 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 250 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Педикюр + пленочное покрытие<em>ТОП-мастер — 3 400 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Педикюр пальчиков + пленочное покрытие<em>ТОП-мастер — 2 950 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 750 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Педикюр без покрытия<em>ТОП-мастер — 2 500 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Педикюр пальчиков без покрытия<em>ТОП-мастер — 2 050 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 850 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Педикюр: только стопы<em>ТОП-мастер — 1 550 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 350 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Японский педикюр, полный<em>ТОП-мастер — 3 200 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Японский педикюр, пальчики<em>ТОП-мастер — 2 450 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 250 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Комплекс SPA: японский педикюр + парафинотерапия<em>ТОП-мастер — 3 400 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Педикюр мужской<em>ТОП-мастер — 2 550 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ремонт ногтя, 1 ноготь<em>10 ногтей — 500 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">50 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Обработка травмированного/деформированного ногтя<em>в описании — 300–500 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 300 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Френч</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">500 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Маникюр</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Маникюр с покрытием гель-лак, базовый<em>ТОП-мастер — 2 500 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Маникюр + гель: укрепление гелем + гель-лак<em>ТОП-мастер — уточнить: в прайсе 300 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 600 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Маникюр гель + френч<em>ТОП-мастер — 3 400 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Маникюр без покрытия<em>ТОП-мастер — 1 350 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 250 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Экспресс маникюр</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">600 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Японский маникюр<em>ТОП-мастер — 2 500 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">SPA: японский маникюр + парафинотерапия<em>ТОП-мастер — 2 700 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Маникюр детский, 5–10 лет<em>ТОП-мастер — 1 000 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Маникюр мужской<em>ТОП-мастер — 1 400 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 300 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Снятие гель-лака без покрытия</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ремонт ногтя при покрытии гелем/гель-лаком<em>в описании — 100–150 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Простой дизайн, 1 ноготь<em>10 ногтей — 800 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">50 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Сложный дизайн, 1 ноготь<em>10 ногтей — 800 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">50 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Наращивание ногтей</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Наращивание, длина 1–2<em>ТОП-мастер — 3 200 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Наращивание, длина 3–4<em>ТОП-мастер — 3 400 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Наращивание, длина 5–6<em>ТОП-мастер — 3 700 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Снятие при повторном наращивании<em>в описании — 200–300 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Снятие без покрытия или наращивания<em>в описании — 500–600 ₽</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 500 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Брови и ресницы</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Ламинирование ресниц + окрашивание ресниц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Окрашивание ресниц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Коррекция бровей</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Окрашивание бровей без коррекции</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Оформление бровей + окрашивание + коррекция</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ламинирование бровей: долговременная укладка + окрашивание + коррекция</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ламинирование бровей: долговременная укладка + коррекция</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Прореживание бровей без окрашивания и коррекции</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Удаление нежелательных волосков воском</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мужская коррекция</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 700 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Массаж ног</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Массаж ног, 10 минут</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">350 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Массаж ног, 20 минут</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">600 ₽</span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">На карточке пометка «Обновлено 16 ноября» (год не указан). В строке «Маникюр + гель» для ТОП-мастера в прайсе стоит 300 ₽ при 2 600 ₽ у мастера — цену уточняем.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Как записаться</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Откройте онлайн-запись YCLIENTS</h3><p>Кнопка «Записаться онлайн» ведёт на страницу онлайн-записи студии: выберите услугу и удобное время.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Или напишите в мессенджер</h3><p>В форме на сайте выберите услугу, день и время — текст заявки можно отправить в WhatsApp или Telegram.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Уточните детали</h3><p>Если в прайсе стоит «уточнить» или нужен дизайн, опишите пожелание в сообщении.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Приходите на Кирова, 5А</h3><p>4-й этаж, ежедневно с 10:00 до 21:00. На карточке отмечены парковка и Wi-Fi.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/work2.webp" alt="Длинные красные ногти с украшением-цепочкой" loading="lazy" decoding="async"><figcaption>Длинные красные ногти с цепочкой</figcaption></figure><figure><img class="" src="assets/work3.webp" alt="Светлый розово-нюдовый маникюр с тонким белым краем" loading="lazy" decoding="async"><figcaption>Светлый маникюр с белым краем</figcaption></figure><figure><img class="" src="assets/pedicure.webp" alt="Ноги в аппарате для педикюра MARUTAKA с бирюзовой подсветкой" loading="lazy" decoding="async"><figcaption>Аппарат для педикюра MARUTAKA</figcaption></figure></section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Коротко о студии</h2></header>
+    <ul class="s-promises">
+      <li><h3>5,0 из 5 на Яндекс.Картах</h3><p>111 отзывов и 154 оценки; на карточке 294 фото.</p></li>
+      <li><h3>Онлайн-запись YCLIENTS</h3><p>Кнопка «Записаться онлайн» открывает страницу онлайн-записи; WhatsApp и Telegram — запасные каналы.</p></li>
+      <li><h3>Маникюр, педикюр, брови и ресницы</h3><p>В прайсе — покрытие гель-лаком, наращивание, японский и SPA-уход, ламинирование и окрашивание.</p></li>
+      <li><h3>Парковка, Wi-Fi, сертификаты</h3><p>Просп. Кирова, 5А, 4-й этаж; ежедневно 10:00–21:00. Есть подарочный сертификат.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">5,0</span><span class="s-reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span><span class="s-reviews__count">111 отзывов</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/nails/14894388068/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«✨Я была записана на снятие маникюра 💅 !
+Очень понравился салон своей тёплой, светлой и доброжелательной атмосферой 🥹✨☺️💖. Благодарю мастера Дарью 🥹за профессиональный подход и внимательность⭐️! Было приятно видеть прекрасное украшение - это улыбки ☺️😍🙂😁!»</blockquote><p class="s-reviews__who">Мария Коротенкова · 18 августа 2025</p></li>
+      <li><blockquote>«Мария Панова супер мастер❤️ пришла первый раз и осталась максимально довольна. Мария невероятно чуткая и внимательная. И маникюр и педикюр получились просто ИДЕАЛЬНЫМИ!!! Спасибо огромное🌷🌷🌷»</blockquote><p class="s-reviews__who">julia i. · 13 июля 2025</p></li>
+      <li><blockquote>«Спонтанно пошли с подругой на маникюр и педикюр, приехав в Томск. Нам повезло, что наткнулись на это место. Очень приятные сотрудники, доброжелательная атмосфера. Под нас подстроили расписание, сделали все быстро и аккуратно. Результат порадовал и меня, и подругу. Спасибо мастерицам Марии и Елене! Отличное место, смело сюда идите, не пожалеете🙂»</blockquote><p class="s-reviews__who">Вера Рабинович · 7 июля 2025</p></li>
+    </ul>
+    <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq"><details><summary>Как записаться?</summary><p>Нажмите «Записаться онлайн» — откроется онлайн-запись YCLIENTS. Или напишите в WhatsApp / Telegram, выбрав услугу, день и время в форме на сайте, либо позвоните: +7 (923) 457-75-51.</p></details><details><summary>Сколько стоит маникюр с покрытием?</summary><p>Базовый маникюр с покрытием гель-лак — 2 200 ₽ у мастера и 2 500 ₽ у ТОП-мастера. Остальные цены — в прайсе.</p></details><details><summary>Почему у «Маникюр + гель» для ТОП-мастера стоит «уточнить»?</summary><p>В прайсе на карточке в этой строке указано 300 ₽ при 2 600 ₽ у мастера — цена выбивается из прайса. Уточните стоимость при записи.</p></details><details><summary>Есть ли скидка на первый визит?</summary><p>В промо-блоке карточки указано: для новых клиентов — скидка 500 ₽ на первый визит и 500 бонусов на второй визит (1 бонус = 1 ₽). Условия и сроки уточняйте в студии.</p></details><details><summary>Делаете ли брови и ресницы?</summary><p>Да, в прайсе есть ламинирование и окрашивание ресниц, коррекция и окрашивание бровей, ламинирование бровей и комплексы.</p></details><details><summary>Где находится студия?</summary><p>Томск, проспект Кирова, 5А, 4-й этаж. Ежедневно с 10:00 до 21:00; на карточке отмечены парковка и Wi-Fi.</p></details></div>
+  </section>
+
+  <section class="s-section s-final s-reveal" id="contacts">
+    <header class="s-section__head"><h2>Записаться в Nails онлайн или в мессенджере</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>просп. Кирова, 5А, этаж 4, Томск</dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно 10:00–21:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+79234577551">+7 (923) 457-75-51</a></dd></div>
+      </dl>
+      <div class="s-contacts__note-wrap">
+        <div class="s-contacts__actions">
+          <a class="s-btn" href="https://n296794.yclients.ru/" target="_blank" rel="noopener">Записаться онлайн</a>
+          <a class="s-btn s-btn--ghost" data-s-msg="whatsapp" href="#">WhatsApp</a>
+          <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="#">Telegram</a>
       </div>
-    </section>
-
-    <!-- 3 · СТЕРИЛЬНОСТЬ И МАТЕРИАЛЫ -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#f7eeec" id="studiya" aria-label="Студия">
-      <div class="v-wrap clean">
-        <figure class="clean__fig" data-v-reveal="left" data-v-reveal-at="0.12 0.5">
-          <img src="assets/studio.webp" alt="Зал студии Nails: рабочие места мастеров, светлые стены, люстры" width="1600" height="1000" loading="lazy">
-        </figure>
-        <div class="clean__copy" data-v-in data-v-stagger="60">
-          <span class="v-label">07 · Студия</span>
-          <h2 class="v-display nd nd--lg">Светлая студия на Кирова</h2>
-          <ul class="facts">
-            <li><b>Стильная студия</b><span>«Стильная студия, красивое обслуживание, мастера профи» – из отзыва на Яндекс.Картах</span></li>
-            <li><b>Запись на удобное время</b><span>«Запись на следующий день – это безумное удобство», пишет клиентка</span></li>
-            <li><b>Два уровня мастеров</b><span>В прайсе цены мастера и ТОП-мастера: выбирайте по бюджету</span></li>
-            <li><b>Маникюр, педикюр, брови и ресницы</b><span>Всё в одной студии, 4-й этаж, проспект Кирова, 5А</span></li>
-          </ul>
-          <div class="cta">
-            <a class="v-btn" href="https://wa.me/79234577551" target="_blank" rel="noopener">Записаться</a>
-            <span>Студия открыта ежедневно с 10:00 до 21:00.</span>
-          </div>
-        </div>
+        <p class="s-send__note" data-s-copied hidden style="margin-top:8px">Текст скопирован – вставьте его в чат.</p>
       </div>
-    </section>
-
-    <!-- 4 · МАСТЕР -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#f3e7e4" id="pedikyur" aria-label="Японский педикюр">
-      <div class="v-wrap master">
-        <div class="master__copy" data-v-in data-v-stagger="70">
-          <span class="v-label">08 · Японский педикюр</span>
-          <h2 class="v-display nd nd--lg">Японский педикюр и SPA-уход</h2>
-          <div class="lines">
-            <p>Обработка стоп, удаление кутикулы, шлифовка и полировка ногтей пастами с минералами и воском.</p>
-            <p>SPA-комплекс: японский педикюр и парафинотерапия – восстановление ногтей, питание кожи стоп.</p>
-            <p>Есть и японский маникюр с парафинотерапией: гладкие, блестящие ногти и мягкая кожа рук.</p>
-          </div>
-        </div>
-        <figure class="master__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.5">
-          <img src="assets/japan.webp" alt="Педикюр: розовое покрытие на ногтях ног, SPA-уход" width="900" height="1200" loading="lazy">
-          <div class="v-scrim v-scrim--light v-scrim--band" aria-hidden="true"></div>
-          <figcaption>
-            <b>Японский педикюр</b>
-            <span>2900&nbsp;₽ полный · 2250&nbsp;₽ пальчики</span>
-            <span class="fact">SPA с парафинотерапией – 3100&nbsp;₽</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 5 · ОТЗЫВЫ С ЯНДЕКС.КАРТ: только настоящие, целиком на слотах -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#f7eeec" id="otzyvy" aria-label="Отзывы с Яндекс.Карт">
-      <div class="v-wrap reviews">
-        <div class="reviews__head" data-v-in data-v-stagger="60">
-          <div>
-            <span class="v-label">09 · Отзывы</span>
-            <h2 class="v-display nd nd--lg">Что пишут на Яндекс.Картах</h2>
-          </div>
-          <div class="reviews__rating">
-            <span class="reviews__num v-nums">5.0</span>
-            <span class="reviews__stars" style="--r: 5.0" role="img" aria-label="рейтинг 5.0 из 5"></span>
-            <span><span class="v-soft">111 отзывов</span> · <a href="https://yandex.ru/maps/org/nails/14894388068/" target="_blank" rel="noopener">Читать все отзывы</a></span>
-          </div>
-        </div>
-        <ul class="reviews__list" data-v-in data-v-stagger="90">
-          <li class="reviews__item reviews__item--big">
-            <p class="reviews__text">«Срочно нужно было сделать педикюр, искала рядом с работой чтобы попасть в тот же день.»</p>
-            <p class="reviews__meta"><b>Анастасия Ш.</b> · 8 июля 2024 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-          <li class="reviews__item">
-            <p class="reviews__text">«Запись на следующий день это безумное удобство.»</p>
-            <p class="reviews__meta"><b>Анастасия Ггг</b> · 24 сентября 2024 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-          <li class="reviews__item">
-            <p class="reviews__text">«Стильная студия, красивое обслуживание, мастера профи, идеальное выполнение дизайна.»</p>
-            <p class="reviews__meta"><b>Галина Верхотурова</b> · 19 сентября · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 6 · ЗАПИСЬ: финал держит реплику, футер внутри сцены -->
-    <section data-v-act="pin" data-v-span="1.4" id="zapis" aria-label="Записаться">
-      <div data-v-stage>
-        <div class="close">
-          <div class="close__inner">
-            <div data-v-cue="0.04">
-              <h2 class="v-display nd nd--xl">Запишитесь онлайн или в мессенджере</h2>
-              <p>Напишите в WhatsApp или позвоните: подскажем цену и свободное время.</p>
-              <div class="close__btns">
-                <a class="v-btn" href="https://wa.me/79234577551" target="_blank" rel="noopener">Записаться</a>
-                <a class="v-btn v-btn--ghost" href="tel:+79234577551">Позвонить</a>
-              </div>
-            </div>
-            <div class="close__meta" data-v-cue="0.1">
-              <a class="close__tel" href="tel:+79234577551">+7 (923) 457-75-51</a>
-              <span><b>проспект Кирова, 5А, этаж 4</b>, Томск</span>
-              <span>Ежедневно 10:00–21:00</span>
-              <span>Telegram: @nailstskk · ВКонтакте: club222955778</span>
-              <a href="https://yandex.ru/maps/org/nails/14894388068/" target="_blank" rel="noopener">Как добраться: студия на Яндекс.Картах</a>
-            </div>
-          </div>
-          <footer class="foot">
-            <span>Nails · Томск</span>
-            <span>Маникюр, педикюр, японский педикюр, наращивание, брови и ресницы</span>
-          </footer>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <dialog class="zoom" id="zoom" aria-label="Фото работы крупно">
-    <button class="zoom__close" type="button" aria-label="Закрыть">×</button>
-    <img id="zoom-img" alt="" width="900" height="1200">
-  </dialog>
-</div>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "NailSalon",
-  "name": "Nails",
-  "description": "Студия маникюра и педикюра в Томске: цены из прайса, запись онлайн.",
-  "telephone": "+7 (923) 457-75-51",
-  "priceRange": "от 600 ₽",
-  "address": { "@type": "PostalAddress", "streetAddress": "проспект Кирова, 5А", "addressLocality": "Томск", "addressCountry": "RU" },
-  "openingHours": "Mo-Su 10:00-21:00",
-  "sameAs": ["https://yandex.ru/maps/org/nails/14894388068/"]
-}
-</script>
-
-<script src="vibe.js"></script>
-<script>
-  (function () {
-    var act = document.getElementById('raboty');
-    var stage = act.querySelector('[data-v-stage]');
-    var intro = act.querySelector('.gal__intro');
-    var ptr = act.querySelector('.pointer');
-    var works = Array.prototype.slice.call(act.querySelectorAll('.work'));
-    var num = document.getElementById('ptr-n'), name = document.getElementById('ptr-name');
-
-    // Тач: движок делает сцену горизонтальной прокруткой пальцем. Вводную карточку
-    // и указатель выносим над ленту, чтобы первый экран был заголовок + цена + кнопка,
-    // а лента начиналась с работы 01 целиком.
-    if (window.matchMedia('(pointer: coarse)').matches) {
-      act.insertBefore(intro, stage);
-      act.insertBefore(ptr, stage);
-      act.classList.add('gal--touch');
-    }
-
-    Vibe.mount(document.querySelector('.v-page'));
-
-    // Фирменный ход: линия-указатель над лентой. Номер и техника работы, что сейчас
-    // в центре; у неё подпись полной плотности (класс is-near). Заполнение линии –
-    // --gal-p на указателе: на десктопе это --v-p акта, на тач – положение ленты.
-    var last = -1;
-    function set(best, p) {
-      ptr.style.setProperty('--gal-p', p.toFixed(4));
-      if (best !== last) {
-        last = best;
-        works.forEach(function (w, i) { w.classList.toggle('is-near', i === best); });
-        num.textContent = String(best + 1).padStart(2, '0');
-        name.textContent = works[best].getAttribute('data-work');
-      }
-    }
-    function nearest(cx) {
-      var best = 0, bd = Infinity;
-      works.forEach(function (w, i) {
-        var b = w.getBoundingClientRect(), d = Math.abs(b.left + b.width / 2 - cx);
-        if (d < bd) { bd = d; best = i; }
-      });
-      return best;
-    }
-    if (Vibe.coarse) {
-      var onScroll = function () {
-        var max = stage.scrollWidth - stage.clientWidth, x = stage.scrollLeft;
-        // текущая – карточка у точки снапа (левый край + отступ), а не у центра экрана:
-        // на планшете видны две карточки сразу, центр между ними неоднозначен
-        var r = stage.getBoundingClientRect();
-        var pad = parseFloat(getComputedStyle(stage).scrollPaddingInlineStart) || parseFloat(getComputedStyle(stage).scrollPaddingLeft) || 0;
-        var best = nearest(r.left + pad + works[0].getBoundingClientRect().width / 2);
-        if (x < 4) best = 0;
-        if (max - x < 4) best = works.length - 1;
-        set(best, max > 0 ? x / max : 0);
-      };
-      stage.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll);
-      onScroll();
-    } else {
-      var live = false, lastP = -1;
-      var tick = function () {
-        var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
-        if (p !== lastP) {
-          lastP = p;
-          var best = nearest(window.innerWidth / 2);
-          if (p < 0.03) best = 0;                      // при загрузке всегда «01 / 05»
-          if (p > 0.97) best = works.length - 1;       // в конце хода – последняя работа
-          set(best, p);
-        }
-        if (live) requestAnimationFrame(tick);
-      };
-      new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
-      tick();
-    }
-
-    // Тап или клик по работе – фото крупно в нативном dialog. Без JS ссылка открывает файл.
-    var dlg = document.getElementById('zoom'), big = document.getElementById('zoom-img');
-    if (dlg && typeof dlg.showModal === 'function') {
-      Array.prototype.forEach.call(document.querySelectorAll('[data-zoom]'), function (a) {
-        a.addEventListener('click', function (e) {
-          e.preventDefault();
-          var img = a.querySelector('img');
-          big.src = a.getAttribute('href'); big.alt = img ? img.alt : '';
-          dlg.showModal();
-        });
-      });
-      dlg.addEventListener('click', function () { dlg.close(); });
-      dlg.addEventListener('close', function () { big.removeAttribute('src'); });
-    }
-  })();
-</script>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Nails · Томск</p><p>Маникюр, педикюр, наращивание, дизайн, брови, ресницы, массаж ног</p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="https://n296794.yclients.ru/" target="_blank" rel="noopener">Записаться онлайн</a><a class="s-btn s-btn--ghost" href="tel:+79234577551">Позвонить</a></nav>
+<script src="style.js" defer></script>
 </body>
 </html>
